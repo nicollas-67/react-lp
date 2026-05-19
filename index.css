@@ -1,0 +1,4 @@
+/* so vai tag pura */
+body{background:#111;color:#fff;font-family:Arial}
+nav,footer,.card,.formulario{display:flex;gap:10px}
+.formulario{flex-direction:column}
